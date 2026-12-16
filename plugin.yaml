@@ -1,0 +1,11 @@
+name: fluence
+kind: model-provider
+version: "0.1.0"
+description: Fluence Inference, an OpenAI-compatible model router
+author: Daniel
+requires_hermes: ">=0.23.0"
+requires_env:
+  - name: FLUENCE_API_KEY
+    description: Fluence Inference API key
+    url: https://inference.fluence.cloud/app/keys
+    secret: true
